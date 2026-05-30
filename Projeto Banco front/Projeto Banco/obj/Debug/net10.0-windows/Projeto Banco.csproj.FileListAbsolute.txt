@@ -1,0 +1,24 @@
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\bin\Debug\net10.0-windows\Projeto Banco.exe
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\bin\Debug\net10.0-windows\Projeto Banco.deps.json
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\bin\Debug\net10.0-windows\Projeto Banco.runtimeconfig.json
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\bin\Debug\net10.0-windows\Projeto Banco.dll
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\bin\Debug\net10.0-windows\Projeto Banco.pdb
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\bin\Debug\net10.0-windows\Newtonsoft.Json.dll
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto Banco.csproj.AssemblyReference.cache
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto_Banco.Deposito.resources
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto_Banco.Extrato.resources
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto_Banco.Form1.resources
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto_Banco.Form3.resources
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto_Banco.FormHome.resources
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto_Banco.Saque.resources
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto Banco.csproj.GenerateResource.cache
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto Banco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto Banco.AssemblyInfoInputs.cache
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto Banco.AssemblyInfo.cs
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto Banco.csproj.CoreCompileInputs.cache
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto .1287230B.Up2Date
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto Banco.dll
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\refint\Projeto Banco.dll
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto Banco.pdb
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\Projeto Banco.genruntimeconfig.cache
+C:\Users\iagop\source\repos\Projeto Banco\Projeto Banco\obj\Debug\net10.0-windows\ref\Projeto Banco.dll
